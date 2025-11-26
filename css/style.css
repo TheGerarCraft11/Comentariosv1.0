@@ -1,0 +1,97 @@
+/* Reset básico */
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f2f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Contenedor principal */
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Encabezados */
+h1 { font-size: 2.5rem; margin-bottom: 20px; color: #1a1a1a; }
+h2 { font-size: 1.5rem; margin-bottom: 15px; color: #222; }
+
+/* Tarjetas modernas */
+.card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+/* Botones */
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 8px;
+    background: linear-gradient(90deg,#4facfe,#00f2fe);
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    margin: 10px 0;
+    transition: 0.3s ease;
+}
+.btn:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* Formularios */
+input, textarea, button {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+input:focus, textarea:focus { border-color: #4facfe; outline: none; }
+button { background: #4facfe; color: white; border: none; cursor: pointer; }
+button:hover { background: #00f2fe; }
+
+/* Comentarios */
+.comment {
+    border-left: 4px solid #4facfe;
+    padding-left: 15px;
+    margin-bottom: 20px;
+    background: #f9faff;
+    border-radius: 8px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+/* Tablas admin */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+th, td {
+    border-bottom: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+th { background: #4facfe; color: white; }
+tr:hover { background: #f1faff; }
+
+/* Responsive */
+@media(max-width:768px){
+    .container { padding: 0 15px; }
+    .btn { width: 100%; text-align: center; }
+}
